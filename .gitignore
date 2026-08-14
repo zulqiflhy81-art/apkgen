@@ -1,0 +1,7 @@
+*.apk
+*.zip
+*.pyc
+__pycache__/
+bin/
+.buildozer/
+*.log
